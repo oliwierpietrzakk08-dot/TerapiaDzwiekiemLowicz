@@ -6,63 +6,49 @@ import PageHero from '../components/PageHero.astro';
 <Layout title="Kontakt | Krystyna Perkowska" isHome={false}>
   <PageHero title="KONTAKT" />
   
-  <section class="py-12 md:py-24 bg-white text-brand-dark reveal">
+  <section class="py-12 md:py-24 bg-white text-brand-black reveal">
     <div class="max-w-[1280px] mx-auto px-6">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
-        <div>
-          <span class="font-barlow font-bold text-brand-brown caps tracking-[0.2em] text-sm mb-4 block">
-            FORMULARZ
-          </span>
-          <h2 class="text-[3rem] font-normal font-cormorant leading-tight mb-8">Napisz do mnie</h2>
-          <form class="space-y-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <input type="text" placeholder="Imię" class="w-full px-6 py-4 bg-brand-offwhite rounded-full border border-brand-brown/10 focus:outline-none focus:border-brand-brown font-sans text-sm transition-all" />
-              <input type="email" placeholder="E-mail" class="w-full px-6 py-4 bg-brand-offwhite rounded-full border border-brand-brown/10 focus:outline-none focus:border-brand-brown font-sans text-sm transition-all" />
-            </div>
-            <textarea placeholder="W czym mogę Ci pomóc?" rows="5" class="w-full px-6 py-4 bg-brand-offwhite rounded-[24px] border border-brand-brown/10 focus:outline-none focus:border-brand-brown font-sans text-sm transition-all"></textarea>
-            <button type="submit" class="w-full py-5 bg-brand-dark text-white font-sans font-bold pill hover:brightness-125 transition-all duration-300 uppercase tracking-widest text-sm">
-              Wyślij wiadomość
-            </button>
-          </form>
-        </div>
+      <div class="max-w-2xl mx-auto text-center">
+        <span class="font-barlow font-bold text-brand-brown caps tracking-[0.2em] text-sm mb-4 block">
+          UMÓW SIĘ
+        </span>
+        <h2 class="text-[3rem] font-normal font-cormorant leading-tight mb-12">Skontaktuj się</h2>
+        
+        <div class="space-y-12 mb-16">
+          <div class="flex flex-col items-center gap-4">
+             <div class="w-12 h-12 rounded-full bg-brand-offwhite flex items-center justify-center text-brand-brown flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+             </div>
+             <div>
+                <h4 class="font-barlow font-bold text-xs tracking-widest text-brand-brown uppercase mb-1">Telefon</h4>
+                <p class="text-2xl font-sans font-medium text-brand-black">797 124 446</p>
+             </div>
+          </div>
 
-        <div class="flex flex-col justify-center">
-          <div class="space-y-12">
-            <div class="flex gap-6 items-start">
-               <div class="w-12 h-12 rounded-full bg-brand-offwhite flex items-center justify-center text-brand-brown flex-shrink-0">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-               </div>
-               <div>
-                  <h4 class="font-barlow font-bold text-xs tracking-widest text-brand-brown uppercase mb-1">Telefon</h4>
-                  <p class="text-2xl font-sans font-medium text-brand-dark">797 124 446</p>
-               </div>
-            </div>
+          <div class="flex flex-col items-center gap-4">
+             <div class="w-12 h-12 rounded-full bg-brand-offwhite flex items-center justify-center text-brand-brown flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+             </div>
+             <div>
+                <h4 class="font-barlow font-bold text-xs tracking-widest text-brand-brown uppercase mb-1">E-mail</h4>
+                <p class="text-2xl font-sans font-medium text-brand-black">terapiadzwiekiemlowicz@gmail.com</p>
+             </div>
+          </div>
 
-            <div class="flex gap-6 items-start">
-               <div class="w-12 h-12 rounded-full bg-brand-offwhite flex items-center justify-center text-brand-brown flex-shrink-0">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-               </div>
-               <div>
-                  <h4 class="font-barlow font-bold text-xs tracking-widest text-brand-brown uppercase mb-1">E-mail</h4>
-                  <p class="text-2xl font-sans font-medium text-brand-dark">terapiadzwiekiemlowicz@gmail.com</p>
-               </div>
-            </div>
-
-            <div class="flex gap-6 items-start">
-               <div class="w-12 h-12 rounded-full bg-brand-offwhite flex items-center justify-center text-brand-brown flex-shrink-0">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-               </div>
-               <div>
-                  <h4 class="font-barlow font-bold text-xs tracking-widest text-brand-brown uppercase mb-1">Lokalizacja</h4>
-                  <p class="text-2xl font-sans font-medium text-brand-dark">Łowicz, ul. Kozia</p>
-               </div>
-            </div>
-
-            <a href="https://booksy.com" target="_blank" class="w-full py-5 border-[1.5px] border-brand-dark text-brand-dark font-sans font-bold pill hover:bg-brand-dark hover:text-white transition-all duration-300 uppercase tracking-widest text-sm text-center block">
-               Zarezerwuj sesję na Booksy
-            </a>
+          <div class="flex flex-col items-center gap-4">
+             <div class="w-12 h-12 rounded-full bg-brand-offwhite flex items-center justify-center text-brand-brown flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+             </div>
+             <div>
+                <h4 class="font-barlow font-bold text-xs tracking-widest text-brand-brown uppercase mb-1">Lokalizacja</h4>
+                <p class="text-2xl font-sans font-medium text-brand-black">Łowicz, ul. Kozia</p>
+             </div>
           </div>
         </div>
+
+        <a href="https://booksy.com" target="_blank" class="inline-block px-12 py-5 bg-brand-dark text-white font-sans font-bold pill hover:brightness-110 transition-all duration-300 uppercase tracking-widest text-sm shadow-xl">
+           Zarezerwuj sesję na Booksy
+        </a>
       </div>
     </div>
   </section>

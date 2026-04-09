@@ -5,6 +5,7 @@ export default {
     extend: {
       colors: {
         'brand-dark': '#d2d6ce',
+        'brand-black': '#1a1a18',
         'brand-gold': '#C9A84C',
         'brand-cream': '#F5F0E8',
         'brand-offwhite': '#FAF8F5',

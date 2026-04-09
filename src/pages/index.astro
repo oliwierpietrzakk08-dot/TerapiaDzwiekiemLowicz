@@ -10,6 +10,20 @@ import Layout from '../layouts/Layout.astro';
       <div class="absolute inset-0 z-0 bg-no-repeat bg-center bg-cover" style="background-image: url('/images/background.svg');">
       </div>
 
+      <!-- Social Icons (Top Left) -->
+      <div id="hero-socials" class="absolute top-6 left-8 z-20 flex gap-4 transition-opacity duration-300">
+        <a href="#" class="text-white hover:opacity-70 transition-opacity duration-200">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="text-white hover:opacity-70 transition-opacity duration-200">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+        </a>
+        <a href="#" class="text-white hover:opacity-70 transition-opacity duration-200 flex items-center gap-2 group">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+          <span class="font-barlow font-bold text-[0.7rem] tracking-widest hidden md:inline text-white">BOOKSY</span>
+        </a>
+      </div>
+
       <!-- Hero Content -->
       <div class="relative z-10 w-full h-full pt-32 px-8 flex flex-col items-start md:pl-8 hero-content-container">
         <div class="max-w-4xl hero-text-wrapper">
@@ -27,25 +41,25 @@ import Layout from '../layouts/Layout.astro';
         </div>
 
         <!-- Hero Buttons -->
-        <div class="relative md:absolute mt-[6vh] md:mt-0 md:bottom-[20%] left-0 w-full flex justify-center gap-6 animate-slide-up delay-500">
-          <a href="https://booksy.com" target="_blank" class="px-10 py-5 border-[1.5px] border-white text-white font-sans font-medium pill hover:bg-white/10 transition-all duration-300">
+        <div class="relative md:absolute mt-[6vh] md:mt-0 md:bottom-[20%] left-0 w-full flex justify-center items-center gap-3 md:gap-4 animate-slide-up delay-500">
+          <a href="https://booksy.com" target="_blank" class="w-[140px] h-[52px] md:w-[160px] md:h-[56px] flex items-center justify-center border-[1.5px] border-white text-white font-barlow font-bold text-[0.85rem] tracking-[0.1em] uppercase pill hover:bg-white/10 transition-all duration-300">
             ZAPISZ SIĘ
           </a>
-          <a href="/o-mnie" class="px-10 py-5 bg-white text-brand-dark font-sans font-bold pill hover:scale-105 transition-transform duration-300 shadow-xl">
+          <a href="/o-mnie" class="w-[140px] h-[52px] md:w-[160px] md:h-[56px] flex items-center justify-center bg-white text-brand-black font-barlow font-bold text-[0.85rem] tracking-[0.1em] uppercase pill hover:scale-105 transition-transform duration-300 shadow-xl">
             ZOBACZ WIĘCEJ
           </a>
         </div>
 
         <!-- More Button (Bottom Right) -->
-        <a href="/o-mnie" class="absolute bottom-8 right-8 w-12 h-12 rounded-full border border-white flex items-center justify-center text-white hover:bg-white/10 transition-all duration-300 group">
+        <a href="/o-mnie" class="absolute bottom-8 right-8 w-12 h-12 rounded-full border-[1.5px] border-white flex items-center justify-center text-white hover:bg-white/10 transition-all duration-300 group">
           <span class="sr-only">Więcej</span>
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:translate-y-1 transition-transform"><path d="m6 9 6 6 6-6"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:translate-y-1 transition-transform"><path d="m6 9 6 6 6-6"/></svg>
         </a>
       </div>
     </section>
 
     <!-- Section 3 — O mnie -->
-    <section id="o-mnie" class="py-12 md:py-24 bg-white text-brand-dark reveal">
+    <section id="o-mnie" class="py-12 md:py-24 bg-white text-brand-black reveal">
       <div class="max-w-[1280px] mx-auto px-6">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <!-- Left Column: Image -->
@@ -62,13 +76,13 @@ import Layout from '../layouts/Layout.astro';
             <span class="font-barlow font-bold text-brand-brown caps tracking-[0.2em] text-sm mb-4 block">
               KRYSTYNA PERKOWSKA
             </span>
-            <h2 class="text-[3rem] font-normal font-cormorant leading-tight mb-6 text-brand-dark">
+            <h2 class="text-[3rem] font-normal font-cormorant leading-tight mb-6 text-brand-black">
               Terapeutka dźwiękiem
             </h2>
-            <p class="font-sans text-brand-dark/75 text-lg leading-[1.7] mb-8">
+            <p class="font-sans text-brand-black/75 text-lg leading-[1.7] mb-8">
               Od lat pomagam ludziom odnaleźć wewnętrzny spokój poprzez moc dźwięku i wibracji. Pracuję z misami tybetańskimi, gongami i innymi instrumentami, które harmonizują ciało i umysł. Każda sesja to indywidualna podróż dostosowana do Twoich potrzeb. Zapraszam Cię do przestrzeni, w której dźwięk staje się lekarstwem.
             </p>
-            <a href="https://booksy.com" target="_blank" class="inline-block px-10 py-5 border-[1.5px] border-brand-dark text-brand-dark font-sans font-bold pill hover:bg-brand-dark hover:text-white transition-all duration-300 tracking-[0.1em] text-sm uppercase">
+            <a href="https://booksy.com" target="_blank" class="inline-block px-10 py-5 border-[1.5px] border-brand-dark text-brand-black font-sans font-bold pill hover:bg-brand-dark hover:text-white transition-all duration-300 tracking-[0.1em] text-sm uppercase">
               Umów sesję
             </a>
           </div>
@@ -79,10 +93,10 @@ import Layout from '../layouts/Layout.astro';
     <!-- Section 4 — Oferta -->
     <section id="oferta" class="reveal">
       <div class="bg-brand-dark py-24 text-center">
-        <span class="font-barlow font-bold text-white/60 caps tracking-[0.2em] text-sm mb-2 block">
+        <span class="font-barlow font-bold text-brand-black/60 caps tracking-[0.2em] text-sm mb-2 block">
           SPRAWDŹ
         </span>
-        <h2 class="text-white font-normal font-cormorant leading-tight" style="font-size: clamp(2.5rem, 5vw, 4.5rem);">
+        <h2 class="text-brand-black font-normal font-cormorant leading-tight" style="font-size: clamp(2.5rem, 5vw, 4.5rem);">
           Co oferuję
         </h2>
       </div>
@@ -94,14 +108,14 @@ import Layout from '../layouts/Layout.astro';
             <div class="text-brand-brown mb-6">
               <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
             </div>
-            <h3 class="text-2xl font-bold font-sans mb-4 text-brand-dark">Sesja indywidualna</h3>
-            <p class="font-sans text-brand-dark/70 text-sm mb-6 leading-relaxed flex-1">
+            <h3 class="text-2xl font-bold font-sans mb-4 text-brand-black">Sesja indywidualna</h3>
+            <p class="font-sans text-brand-black/70 text-sm mb-6 leading-relaxed flex-1">
               Sesja jeden na jeden z misami tybetańskimi. Głęboki relaks, redukcja stresu i praca z ciałem poprzez wibracje dźwięku.
             </p>
             <div class="font-sans text-[0.85rem] text-[#1a1a18]/60 mb-6">
               60 min  ·  od 150 zł
             </div>
-            <a href="/oferta/sesja-indywidualna" class="mt-auto px-6 py-3 border-[1.5px] border-brand-dark text-brand-dark font-sans font-bold pill text-center hover:bg-brand-dark hover:text-white transition-all duration-300 tracking-[0.1em] text-xs uppercase">
+            <a href="/oferta/sesja-indywidualna" class="mt-auto px-6 py-3 border-[1.5px] border-brand-dark text-brand-black font-sans font-bold pill text-center hover:bg-brand-dark hover:text-white transition-all duration-300 tracking-[0.1em] text-xs uppercase">
               Dowiedz się więcej
             </a>
           </div>
@@ -111,14 +125,14 @@ import Layout from '../layouts/Layout.astro';
             <div class="text-brand-brown mb-6">
               <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
             </div>
-            <h3 class="text-2xl font-bold font-sans mb-4 text-brand-dark">Sound Bath grupowy</h3>
-            <p class="font-sans text-brand-dark/70 text-sm mb-6 leading-relaxed flex-1">
+            <h3 class="text-2xl font-bold font-sans mb-4 text-brand-black">Sound Bath grupowy</h3>
+            <p class="font-sans text-brand-black/70 text-sm mb-6 leading-relaxed flex-1">
               Zbiorowa kąpiel dźwiękowa w grupie. Idealna dla par, przyjaciół i osób szukających wspólnego wyciszenia.
             </p>
             <div class="font-sans text-[0.85rem] text-[#1a1a18]/60 mb-6">
               90 min  ·  od 80 zł/os.
             </div>
-            <a href="/oferta/sound-bath" class="mt-auto px-6 py-3 border-[1.5px] border-brand-dark text-brand-dark font-sans font-bold pill text-center hover:bg-brand-dark hover:text-white transition-all duration-300 tracking-[0.1em] text-xs uppercase">
+            <a href="/oferta/sound-bath" class="mt-auto px-6 py-3 border-[1.5px] border-brand-dark text-brand-black font-sans font-bold pill text-center hover:bg-brand-dark hover:text-white transition-all duration-300 tracking-[0.1em] text-xs uppercase">
               Dowiedz się więcej
             </a>
           </div>
@@ -128,14 +142,14 @@ import Layout from '../layouts/Layout.astro';
             <div class="text-brand-brown mb-6">
               <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
             </div>
-            <h3 class="text-2xl font-bold font-sans mb-4 text-brand-dark">Warsztaty</h3>
-            <p class="font-sans text-brand-dark/70 text-sm mb-6 leading-relaxed flex-1">
+            <h3 class="text-2xl font-bold font-sans mb-4 text-brand-black">Warsztaty</h3>
+            <p class="font-sans text-brand-black/70 text-sm mb-6 leading-relaxed flex-1">
               Warsztaty z terapii dźwiękiem dla grup zorganizowanych. Świetne jako integracja, event wellness lub szkolenie uważności.
             </p>
             <div class="font-sans text-[0.85rem] text-[#1a1a18]/60 mb-6">
               3h  ·  wycena indywidualna
             </div>
-            <a href="/oferta/warsztaty" class="mt-auto px-6 py-3 border-[1.5px] border-brand-dark text-brand-dark font-sans font-bold pill text-center hover:bg-brand-dark hover:text-white transition-all duration-300 tracking-[0.1em] text-xs uppercase">
+            <a href="/oferta/warsztaty" class="mt-auto px-6 py-3 border-[1.5px] border-brand-dark text-brand-black font-sans font-bold pill text-center hover:bg-brand-dark hover:text-white transition-all duration-300 tracking-[0.1em] text-xs uppercase">
               Dowiedz się więcej
             </a>
           </div>
@@ -147,10 +161,10 @@ import Layout from '../layouts/Layout.astro';
     <section id="galeria" class="py-24 bg-brand-dark overflow-hidden reveal">
       <div class="max-w-[1280px] mx-auto px-6">
         <div class="mb-12">
-          <span class="font-barlow font-bold text-white/60 caps tracking-widest text-sm mb-2 block">
+          <span class="font-barlow font-bold text-brand-black/60 caps tracking-widest text-sm mb-2 block">
             PRZESTRZEŃ I INSTRUMENTY
           </span>
-          <h2 class="text-[3rem] font-normal font-cormorant text-white">
+          <h2 class="text-[3rem] font-normal font-cormorant text-brand-black">
             Galeria
           </h2>
         </div>
@@ -168,7 +182,7 @@ import Layout from '../layouts/Layout.astro';
         </div>
 
         <div class="flex justify-center">
-          <a href="/galeria" class="px-10 py-3 border-[1.5px] border-white text-white font-sans font-bold pill hover:bg-white hover:text-brand-dark transition-all duration-200 uppercase tracking-widest text-sm">
+          <a href="/galeria" class="px-10 py-3 border-[1.5px] border-white text-white font-sans font-bold pill hover:bg-white hover:text-brand-black transition-all duration-200 uppercase tracking-widest text-sm">
             ZOBACZ WIĘCEJ
           </a>
         </div>
@@ -176,23 +190,23 @@ import Layout from '../layouts/Layout.astro';
     </section>
 
     <!-- Section 6 — Opinie -->
-    <section id="opinie" class="py-12 md:py-24 bg-brand-offwhite text-brand-dark reveal">
+    <section id="opinie" class="py-12 md:py-24 bg-brand-offwhite text-brand-black reveal">
       <div class="max-w-[1280px] mx-auto px-6">
         <div class="mb-12">
           <span class="font-barlow font-bold text-brand-brown caps tracking-widest text-sm mb-2 block">
             CO MÓWIĄ KLIENCI
           </span>
-          <h2 class="text-[3rem] font-normal font-cormorant leading-tight text-brand-dark">
+          <h2 class="text-[3rem] font-normal font-cormorant leading-tight text-brand-black">
             Opinie
           </h2>
         </div>
 
         <div class="relative group">
           <!-- Carousel Navigation -->
-          <button id="prev-btn" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-6 lg:-translate-x-12 z-10 w-11 h-11 rounded-full border border-brand-dark flex items-center justify-center text-brand-dark hover:bg-brand-dark hover:text-white transition-all duration-300 bg-white/80 backdrop-blur-sm shadow-sm md:opacity-0 group-hover:opacity-100">
+          <button id="prev-btn" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-6 lg:-translate-x-12 z-10 w-11 h-11 rounded-full border border-brand-dark flex items-center justify-center text-brand-black hover:bg-brand-dark hover:text-white transition-all duration-300 bg-white/80 backdrop-blur-sm shadow-sm md:opacity-0 group-hover:opacity-100">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
           </button>
-          <button id="next-btn" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-6 lg:translate-x-12 z-10 w-11 h-11 rounded-full border border-brand-dark flex items-center justify-center text-brand-dark hover:bg-brand-dark hover:text-white transition-all duration-300 bg-white/80 backdrop-blur-sm shadow-sm md:opacity-0 group-hover:opacity-100">
+          <button id="next-btn" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-6 lg:translate-x-12 z-10 w-11 h-11 rounded-full border border-brand-dark flex items-center justify-center text-brand-black hover:bg-brand-dark hover:text-white transition-all duration-300 bg-white/80 backdrop-blur-sm shadow-sm md:opacity-0 group-hover:opacity-100">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
           </button>
  
@@ -203,8 +217,8 @@ import Layout from '../layouts/Layout.astro';
               <div class="bg-white p-6 rounded-[12px] border border-black/5 shadow-[0_2px_8px_rgba(0,0,0,0.06)] h-full flex flex-col hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
                 <div class="flex items-center justify-between mb-4">
                   <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-full bg-[#D4E8D0] flex items-center justify-center font-sans font-bold text-brand-dark text-sm">AK</div>
-                    <span class="font-sans font-bold text-brand-dark text-sm">Anna Kowalska</span>
+                    <div class="w-10 h-10 rounded-full bg-[#D4E8D0] flex items-center justify-center font-sans font-bold text-brand-black text-sm">AK</div>
+                    <span class="font-sans font-bold text-brand-black text-sm">Anna Kowalska</span>
                   </div>
                   <span class="font-sans text-[#9E9E9E] text-[0.75rem]">Google</span>
                 </div>
@@ -212,7 +226,7 @@ import Layout from '../layouts/Layout.astro';
                   <div class="flex text-brand-gold text-xs">★★★★★</div>
                   <span class="font-sans text-[0.8rem] text-[#9E9E9E]">2 tygodnie temu</span>
                 </div>
-                <p class="font-sans text-[0.9rem] italic text-brand-dark opacity-75 leading-[1.6] flex-1">
+                <p class="font-sans text-[0.9rem] italic text-brand-black opacity-75 leading-[1.6] flex-1">
                   "Byłam sceptyczna przed pierwszą sesją, ale Krystyna całkowicie mnie zaskoczyła. Dźwięk mis dosłownie wypłukał ze mnie cały stres. Wyszłam jak nowo narodzona. Polecam każdemu kto potrzebuje prawdziwego odpoczynku!"
                 </p>
               </div>
@@ -223,8 +237,8 @@ import Layout from '../layouts/Layout.astro';
               <div class="bg-white p-6 rounded-[12px] border border-black/5 shadow-[0_2px_8px_rgba(0,0,0,0.06)] h-full flex flex-col hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
                 <div class="flex items-center justify-between mb-4">
                   <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-full bg-[#E8D4D0] flex items-center justify-center font-sans font-bold text-brand-dark text-sm">MT</div>
-                    <span class="font-sans font-bold text-brand-dark text-sm">Marek Tomaszewski</span>
+                    <div class="w-10 h-10 rounded-full bg-[#E8D4D0] flex items-center justify-center font-sans font-bold text-brand-black text-sm">MT</div>
+                    <span class="font-sans font-bold text-brand-black text-sm">Marek Tomaszewski</span>
                   </div>
                   <span class="font-sans text-[#9E9E9E] text-[0.75rem]">Google</span>
                 </div>
@@ -232,7 +246,7 @@ import Layout from '../layouts/Layout.astro';
                   <div class="flex text-brand-gold text-xs">★★★★★</div>
                   <span class="font-sans text-[0.8rem] text-[#9E9E9E]">miesiąc temu</span>
                 </div>
-                <p class="font-sans text-[0.9rem] italic text-brand-dark opacity-75 leading-[1.6] flex-1">
+                <p class="font-sans text-[0.9rem] italic text-brand-black opacity-75 leading-[1.6] flex-1">
                   "Przyszedłem z problemami ze snem i po trzech sesjach śpię jak niemowlę. Profesjonalne podejście, piękna przestrzeń i niesamowita energia. Krystyna wie co robi — to nie jest zwykła relaksacja, to prawdziwa terapia."
                 </p>
               </div>
@@ -243,8 +257,8 @@ import Layout from '../layouts/Layout.astro';
               <div class="bg-white p-6 rounded-[12px] border border-black/5 shadow-[0_2px_8px_rgba(0,0,0,0.06)] h-full flex flex-col hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
                 <div class="flex items-center justify-between mb-4">
                   <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-full bg-[#D0D4E8] flex items-center justify-center font-sans font-bold text-brand-dark text-sm">JW</div>
-                    <span class="font-sans font-bold text-brand-dark text-sm">Joanna Wierzbicka</span>
+                    <div class="w-10 h-10 rounded-full bg-[#D0D4E8] flex items-center justify-center font-sans font-bold text-brand-black text-sm">JW</div>
+                    <span class="font-sans font-bold text-brand-black text-sm">Joanna Wierzbicka</span>
                   </div>
                   <span class="font-sans text-[#9E9E9E] text-[0.75rem]">Google</span>
                 </div>
@@ -252,7 +266,7 @@ import Layout from '../layouts/Layout.astro';
                   <div class="flex text-brand-gold text-xs">★★★★★</div>
                   <span class="font-sans text-[0.8rem] text-[#9E9E9E]">3 tygodnie temu</span>
                 </div>
-                <p class="font-sans text-[0.9rem] italic text-brand-dark opacity-75 leading-[1.6] flex-1">
+                <p class="font-sans text-[0.9rem] italic text-brand-black opacity-75 leading-[1.6] flex-1">
                   "Sound bath grupowy z koleżankami był najlepszym pomysłem na wieczór panieński. Wszyscy byliśmy zachwyceni. Krystyna stworzyła magiczną atmosferę. Na pewno wrócimy po więcej!"
                 </p>
               </div>
@@ -263,8 +277,8 @@ import Layout from '../layouts/Layout.astro';
               <div class="bg-white p-6 rounded-[12px] border border-black/5 shadow-[0_2px_8px_rgba(0,0,0,0.06)] h-full flex flex-col hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
                 <div class="flex items-center justify-between mb-4">
                   <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-full bg-[#E8E8D0] flex items-center justify-center font-sans font-bold text-brand-dark text-sm">PK</div>
-                    <span class="font-sans font-bold text-brand-dark text-sm">Piotr Kalinowski</span>
+                    <div class="w-10 h-10 rounded-full bg-[#E8E8D0] flex items-center justify-center font-sans font-bold text-brand-black text-sm">PK</div>
+                    <span class="font-sans font-bold text-brand-black text-sm">Piotr Kalinowski</span>
                   </div>
                   <span class="font-sans text-[#9E9E9E] text-[0.75rem]">Google</span>
                 </div>
@@ -272,7 +286,7 @@ import Layout from '../layouts/Layout.astro';
                   <div class="flex text-brand-gold text-xs">★★★★★</div>
                   <span class="font-sans text-[0.8rem] text-[#9E9E9E]">5 dni temu</span>
                 </div>
-                <p class="font-sans text-[0.9rem] italic text-brand-dark opacity-75 leading-[1.6] flex-1">
+                <p class="font-sans text-[0.9rem] italic text-brand-black opacity-75 leading-[1.6] flex-1">
                   "Polecam szczególnie osobom żyjącym w ciągłym stresie. Jedna sesja indywidualna dała mi więcej niż miesiąc urlopu. Krystyna jest niezwykle empatyczna i uważna. Łowicz ma prawdziwy skarb!"
                 </p>
               </div>
@@ -283,10 +297,10 @@ import Layout from '../layouts/Layout.astro';
     </section>
  
     <!-- Section 6.5 — Mapa -->
-    <section id="mapa" class="py-12 md:py-24 bg-brand-cream text-brand-dark reveal">
+    <section id="mapa" class="py-12 md:py-24 bg-brand-cream text-brand-black reveal">
       <div class="max-w-[1280px] mx-auto px-6">
         <div class="text-center mb-12">
-          <span class="font-barlow font-bold text-[#8B7355] caps tracking-widest text-sm mb-2 block">
+          <span class="font-barlow font-bold text-brand-black caps tracking-widest text-sm mb-2 block">
             GDZIE NAS ZNAJDZIESZ
           </span>
           <h2 class="text-[3rem] font-normal font-cormorant leading-tight text-[#1a1a18]">
@@ -308,84 +322,42 @@ import Layout from '../layouts/Layout.astro';
     </section>
  
     <!-- Section 7 — Kontakt -->
-    <section id="kontakt" class="py-12 md:py-24 bg-white text-brand-dark reveal">
+    <section id="kontakt" class="py-12 md:py-24 bg-white text-brand-black reveal">
       <div class="max-w-[1280px] mx-auto px-6">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
-          <!-- Left Column -->
-          <div>
-            <span class="font-barlow font-bold text-brand-brown caps tracking-widest text-sm mb-2 block">
-              UMÓW SIĘ
-            </span>
-            <h2 class="text-[3rem] font-normal font-cormorant leading-tight mb-8">
-              Skontaktuj się
-            </h2>
-            
-            <div class="space-y-6">
-              <div class="flex items-center gap-4">
-                <div class="text-brand-brown">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-                </div>
-                <span class="font-sans text-brand-dark/80">Łowicz, ul. Kozia, 99-400</span>
+        <div class="max-w-2xl mx-auto text-center">
+          <span class="font-barlow font-bold text-brand-brown caps tracking-widest text-sm mb-2 block">
+            UMÓW SIĘ
+          </span>
+          <h2 class="text-[3rem] font-normal font-cormorant leading-tight mb-12">
+            Skontaktuj się
+          </h2>
+          
+          <div class="space-y-12 mb-16">
+            <div class="flex flex-col items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-brand-offwhite flex items-center justify-center text-brand-brown">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               </div>
-              <div class="flex items-center gap-4">
-                <div class="text-brand-brown">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                </div>
-                <span class="font-sans text-brand-dark/80">797 124 446</span>
-              </div>
-              <div class="flex items-center gap-4">
-                <div class="text-brand-brown">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                </div>
-                <span class="font-sans text-brand-dark/80">terapiadzwiekiemlowicz@gmail.com</span>
-              </div>
+              <p class="font-sans text-xl font-medium">797 124 446</p>
             </div>
 
-            <a href="https://booksy.com" target="_blank" class="inline-block mt-8 px-10 py-5 bg-brand-dark text-white font-sans font-bold pill hover:brightness-125 transition-all duration-300 shadow-lg tracking-[0.1em] text-sm uppercase">
-              Zarezerwuj na Booksy
-            </a>
+            <div class="flex flex-col items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-brand-offwhite flex items-center justify-center text-brand-brown">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <p class="font-sans text-xl font-medium">terapiadzwiekiemlowicz@gmail.com</p>
+            </div>
+
+            <div class="flex flex-col items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-brand-offwhite flex items-center justify-center text-brand-brown">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <p class="font-sans text-xl font-medium">Łowicz, ul. Kozia</p>
+            </div>
           </div>
 
-          <!-- Right Column: Form -->
-          <form class="space-y-4">
-            <div>
-              <label class="block font-sans text-brand-dark/60 text-[0.85rem] mb-1">Imię i nazwisko</label>
-              <input 
-                type="text" 
-                placeholder="Jan Kowalski"
-                class="w-full bg-white text-brand-dark border border-black/20 rounded-[8px] px-4 py-3 focus:border-brand-dark outline-none transition-colors font-sans placeholder:text-brand-dark/35"
-              />
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div>
-                <label class="block font-sans text-brand-dark/60 text-[0.85rem] mb-1">Email</label>
-                <input 
-                  type="email" 
-                  placeholder="twoj@email.com"
-                  class="w-full bg-white text-brand-dark border border-black/20 rounded-[8px] px-4 py-3 focus:border-brand-dark outline-none transition-colors font-sans placeholder:text-brand-dark/35"
-                />
-              </div>
-              <div>
-                <label class="block font-sans text-brand-dark/60 text-[0.85rem] mb-1">Telefon</label>
-                <input 
-                  type="tel" 
-                  placeholder="000 000 000"
-                  class="w-full bg-white text-brand-dark border border-black/20 rounded-[8px] px-4 py-3 focus:border-brand-dark outline-none transition-colors font-sans placeholder:text-brand-dark/35"
-                />
-              </div>
-            </div>
-            <div>
-              <label class="block font-sans text-brand-dark/60 text-[0.85rem] mb-1">Wiadomość</label>
-              <textarea 
-                rows="4" 
-                placeholder="W czym mogę Ci pomóc?"
-                class="w-full bg-white text-brand-dark border border-black/20 rounded-[8px] px-4 py-3 focus:border-brand-dark outline-none transition-colors font-sans resize-none placeholder:text-brand-dark/35"
-              ></textarea>
-            </div>
-            <button type="submit" class="w-full py-5 bg-brand-dark text-white font-sans font-bold pill hover:brightness-125 transition-all duration-300 tracking-[0.1em] text-sm uppercase">
-              Wyślij wiadomość
-            </button>
-          </form>
+          <a href="https://booksy.com" target="_blank" class="inline-block px-12 py-5 bg-brand-dark text-white font-sans font-bold pill hover:brightness-110 transition-all duration-300 uppercase tracking-widest text-sm shadow-xl">
+            Zarezerwuj na Booksy
+          </a>
         </div>
       </div>
     </section>
@@ -413,6 +385,29 @@ import Layout from '../layouts/Layout.astro';
         });
       }
     </script>
+  </main>
+
+  <script>
+    // Visibility toggle for hero socials
+    const heroSection = document.querySelector('section.relative.h-screen');
+    const heroSocials = document.getElementById('hero-socials');
+
+    if (heroSection && heroSocials) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            heroSocials.classList.remove('opacity-0');
+            heroSocials.classList.add('opacity-100');
+          } else {
+            heroSocials.classList.remove('opacity-100');
+            heroSocials.classList.add('opacity-0');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      observer.observe(heroSection);
+    }
+  </script>
 </Layout>
 
 <style>

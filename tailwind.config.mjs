@@ -4,7 +4,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        'brand-dark': '#d2d6ce',
+        'brand-dark': '#F5F0E8',
         'brand-black': '#1a1a18',
         'brand-gold': '#C9A84C',
         'brand-cream': '#F5F0E8',

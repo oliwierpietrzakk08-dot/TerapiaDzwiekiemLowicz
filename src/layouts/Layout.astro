@@ -1,0 +1,241 @@
+---
+interface Props {
+	title: string;
+	isHome?: boolean;
+}
+
+const { title, isHome = false } = Astro.props;
+---
+
+<!doctype html>
+<html lang="pl" class="scroll-smooth">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content="Sesje indywidualne i grupowe z misami tybetańskimi w Łowiczu. Zadzwoń: 797 124 446 lub napisz: terapiadzwiekiemlowicz@gmail.com" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+
+		<!-- Google Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+		
+		<style is:global>
+			:root {
+				--brand-dark: #d2d6ce;
+				--brand-offwhite: #F5F0E8;
+				--brand-brown: #C9A84C;
+			}
+			html {
+				font-family: 'DM Sans', sans-serif;
+				background: #d2d6ce;
+				color: #d2d6ce;
+			}
+			.font-cormorant { font-family: 'Cormorant Garamond', serif; }
+			.font-barlow { font-family: 'Barlow Condensed', sans-serif; }
+			.caps { text-transform: uppercase; }
+			.pill { border-radius: 9999px; }
+
+			/* Animations - Refined to 300ms ease-in-out as per request */
+			.reveal {
+				opacity: 0;
+				transform: translateY(24px);
+				transition: all 0.3s ease-in-out;
+			}
+			.reveal.active {
+				opacity: 1;
+				transform: translateY(0);
+			}
+
+			/* Menu Blur Fix for Safari */
+			.menu-overlay {
+				-webkit-backdrop-filter: blur(8px);
+			}
+
+			/* Custom Utilities */
+			.no-scrollbar::-webkit-scrollbar { display: none; }
+			.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+			
+			@keyframes slide-in-right {
+				from { transform: translateX(100%); opacity: 0; }
+				to { transform: translateX(0); opacity: 1; }
+			}
+			.animate-slide-in-right {
+				animation: slide-in-right 0.3s ease-in-out forwards;
+			}
+		</style>
+	</head>
+	<body class="bg-brand-dark overflow-x-hidden">
+		<!-- Global Navigation Container -->
+		<div class="fixed top-0 left-0 w-full z-[100] h-0">
+			<!-- Top Left: Back Nav + Socials Stacked if needed -->
+			<div class="fixed top-6 left-8 flex flex-col gap-4 z-[101]">
+				{ !isHome && (
+					<a href="/" class="flex items-center gap-2 text-white/70 hover:text-white transition-opacity duration-200 group mb-1">
+						<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:-translate-x-1 transition-transform"><path d="m15 18-6-6 6-6"/></svg>
+						<span class="font-sans text-[0.85rem] font-normal">Strona główna</span>
+					</a>
+				)}
+				
+				<!-- Social Icons Row -->
+				<div class="flex items-center gap-4">
+					<a href="#" class="text-white hover:opacity-70 transition-opacity duration-200">
+						<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+					</a>
+					<a href="#" class="text-white hover:opacity-70 transition-opacity duration-200">
+						<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+					</a>
+					<a href="#" class="text-white hover:opacity-70 transition-opacity duration-200 flex items-center gap-2 group">
+						<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+						<span class="font-barlow font-bold text-[0.7rem] tracking-widest hidden md:inline">BOOKSY</span>
+					</a>
+				</div>
+			</div>
+
+			<!-- Hamburger Menu Button (Right) -->
+			<button id="menu-toggle" class="fixed top-6 right-8 w-12 h-12 flex items-center justify-center text-white focus:outline-none group z-[101]">
+				<div id="hamburger-icon" class="relative w-8 h-5 flex flex-col justify-between overflow-hidden">
+					<span class="w-full h-[2px] bg-white transition-all duration-300 origin-right group-hover:w-1/2"></span>
+					<span class="w-full h-[2px] bg-white transition-all duration-300"></span>
+					<span class="w-full h-[2px] bg-white transition-all duration-300 origin-right group-hover:w-3/4"></span>
+				</div>
+				<div id="close-icon" class="hidden relative w-8 h-8 flex items-center justify-center">
+					<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+				</div>
+			</button>
+		</div>
+
+		<!-- Fullscreen Menu Overlay -->
+		<div id="menu-overlay" class="fixed inset-0 z-[90] menu-overlay hidden opacity-0 transition-all duration-300 bg-black/85 backdrop-blur-[8px]">
+			<div class="h-full w-full flex flex-col items-center justify-center p-8 text-black">
+				<nav class="flex flex-col items-center justify-center gap-[2.5rem] w-full max-w-2xl">
+					<a href="/" class="menu-link-item text-white caps tracking-wider hover:text-white/60 transition-all duration-300 font-light font-cormorant" style="font-size: clamp(1.8rem, 5vw, 3.5rem);">STRONA GŁÓWNA</a>
+					<a href="/o-mnie" class="menu-link-item text-white caps tracking-wider hover:text-white/60 transition-all duration-300 font-light font-cormorant" style="font-size: clamp(1.8rem, 5vw, 3.5rem);">O MNIE</a>
+					
+					<div class="flex flex-col items-center w-full">
+						<button id="oferta-toggle" class="menu-link-item text-white caps tracking-wider hover:text-white/60 transition-all duration-300 font-light font-cormorant flex items-center gap-3" style="font-size: clamp(1.8rem, 5vw, 3.5rem);">
+							OFERTA
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="transition-transform duration-300" id="oferta-arrow"><path d="m6 9 6 6 6-6"/></svg>
+						</button>
+						<div id="oferta-dropdown" class="w-full overflow-hidden max-h-0 opacity-0 transition-all duration-300">
+							<div class="flex flex-col items-center gap-6 pt-4 pb-2">
+								<a href="/oferta/sesja-indywidualna" class="menu-link font-sans text-white/65 hover:text-white transition-all duration-300" style="font-size: calc(0.7 * clamp(1.8rem, 5vw, 3.5rem));">Sesja indywidualna</a>
+								<a href="/oferta/sound-bath" class="menu-link font-sans text-white/65 hover:text-white transition-all duration-300" style="font-size: calc(0.7 * clamp(1.8rem, 5vw, 3.5rem));">Sound Bath grupowy</a>
+								<a href="/oferta/warsztaty" class="menu-link font-sans text-white/65 hover:text-white transition-all duration-300" style="font-size: calc(0.7 * clamp(1.8rem, 5vw, 3.5rem));">Warsztaty</a>
+							</div>
+						</div>
+					</div>
+					
+					<a href="/opinie" class="menu-link-item text-white caps tracking-wider hover:text-white/60 transition-all duration-300 font-light font-cormorant" style="font-size: clamp(1.8rem, 5vw, 3.5rem);">OPINIE</a>
+					<a href="/gdzie-nas-znajdziesz" class="menu-link-item text-white caps tracking-wider hover:text-white/60 transition-all duration-300 font-light font-cormorant text-center" style="font-size: clamp(1.8rem, 5vw, 3.5rem);">GDZIE NAS ZNAJDZIESZ</a>
+					<a href="/kontakt" class="menu-link-item text-white caps tracking-wider hover:text-white/60 transition-all duration-300 font-light font-cormorant" style="font-size: clamp(1.8rem, 5vw, 3.5rem);">KONTAKT</a>
+				</nav>
+			</div>
+		</div>
+
+		<slot />
+
+		<!-- Global Footer -->
+		<footer class="bg-brand-dark py-12 border-t border-brand-brown/10 text-white/50">
+			<div class="max-w-[1280px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+				<p class="font-sans text-[0.85rem]">
+					&copy; 2025 Krystyna Perkowska · Terapia Dźwiękiem · Łowicz
+				</p>
+				<div class="flex items-center gap-6">
+					<a href="#" class="text-white/40 hover:text-white transition-colors duration-300">
+						<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+					</a>
+					<a href="#" class="text-white/40 hover:text-white transition-colors duration-300">
+						<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+					</a>
+				</div>
+			</div>
+		</footer>
+
+		<script>
+			// Global Menu Interactions
+			const menuToggle = document.getElementById('menu-toggle');
+			const menuOverlay = document.getElementById('menu-overlay');
+			const hamburgerIcon = document.getElementById('hamburger-icon');
+			const closeIcon = document.getElementById('close-icon');
+			const ofertaToggle = document.getElementById('oferta-toggle');
+			const ofertaDropdown = document.getElementById('oferta-dropdown');
+			const ofertaArrow = document.getElementById('oferta-arrow');
+
+			// Scrollbar width calculation for jump fix
+			function updateScrollbarWidth() {
+				const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
+				document.documentElement.style.setProperty('--scrollbar-width', scrollbarWidth + 'px');
+			}
+
+			function toggleMenu() {
+				const isOpen = !menuOverlay?.classList.contains('hidden');
+				const fixedElements = [document.body, menuToggle?.parentElement]; // Navigation container
+
+				if (isOpen) {
+					// Closing
+					menuOverlay?.classList.remove('opacity-100');
+					menuOverlay?.classList.add('opacity-0');
+					setTimeout(() => menuOverlay?.classList.add('hidden'), 300);
+					hamburgerIcon?.classList.remove('hidden');
+					closeIcon?.classList.add('hidden');
+					
+					document.body.style.overflow = '';
+					document.body.style.paddingRight = '';
+					if (menuToggle?.parentElement) {
+						(menuToggle.parentElement as HTMLElement).style.paddingRight = '';
+					}
+				} else {
+					// Opening
+					updateScrollbarWidth();
+					menuOverlay?.classList.remove('hidden', 'opacity-0');
+					menuOverlay?.classList.add('opacity-100');
+					hamburgerIcon?.classList.add('hidden');
+					closeIcon?.classList.remove('hidden');
+					
+					document.body.style.overflow = 'hidden';
+					document.body.style.paddingRight = 'var(--scrollbar-width)';
+					if (menuToggle?.parentElement) {
+						(menuToggle.parentElement as HTMLElement).style.paddingRight = 'var(--scrollbar-width)';
+					}
+				}
+			}
+
+			menuToggle?.addEventListener('click', toggleMenu);
+			
+			// Dropdown Toggle
+			ofertaToggle?.addEventListener('click', (e) => {
+				e.stopPropagation();
+				const isExpanded = ofertaDropdown?.classList.contains('max-h-[500px]');
+				if (isExpanded) {
+					ofertaDropdown?.classList.remove('max-h-[500px]', 'opacity-100');
+					ofertaDropdown?.classList.add('max-h-0', 'opacity-0');
+					ofertaArrow?.classList.remove('rotate-180');
+				} else {
+					ofertaDropdown?.classList.remove('max-h-0', 'opacity-0');
+					ofertaDropdown?.classList.add('max-h-[500px]', 'opacity-100');
+					ofertaArrow?.classList.add('rotate-180');
+				}
+			});
+
+			// Reveal Animation Observer
+			const observerOptions = {
+				root: null,
+				threshold: 0.1,
+				rootMargin: '0px'
+			};
+
+			const observer = new IntersectionObserver((entries) => {
+				entries.forEach(entry => {
+					if (entry.isIntersecting) {
+						entry.target.classList.add('active');
+					}
+				});
+			}, observerOptions);
+
+			document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+		</script>
+	</body>
+</html>

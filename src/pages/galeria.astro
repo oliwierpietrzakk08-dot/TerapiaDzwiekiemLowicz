@@ -1,0 +1,49 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+---
+
+<Layout title="Galeria | Krystyna Perkowska" isHome={false}>
+  <PageHero title="GALERIA" />
+
+  <section class="py-12 md:py-24 bg-white text-brand-dark reveal">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div class="mb-12">
+        <span class="font-barlow font-bold text-[#d2d6ce]/70 caps tracking-widest text-sm mb-2 block">
+          PRZESTRZEŃ I INSTRUMENTY
+        </span>
+        <h2 class="text-[3rem] font-normal font-cormorant leading-tight text-[#1a1a18]">
+          Galeria
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- Main Image (Span 2) -->
+        <div class="md:col-span-2 aspect-video md:aspect-auto h-[400px] relative rounded-[8px] overflow-hidden group">
+          <img src="/images/background.svg" alt="Galeria 1" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
+          <div class="absolute inset-0 bg-[#C9A84C]/0 group-hover:bg-[#C9A84C]/15 transition-colors duration-300"></div>
+        </div>
+        
+        <div class="aspect-square relative rounded-[8px] overflow-hidden group">
+          <img src="/images/onasuzdrawianieperkwoskapng.png" alt="Galeria 2" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
+          <div class="absolute inset-0 bg-[#C9A84C]/0 group-hover:bg-[#C9A84C]/15 transition-colors duration-300"></div>
+        </div>
+
+        <div class="aspect-square relative rounded-[8px] overflow-hidden group">
+          <img src="/images/onasuzdrawianieperkwoskapng.png" alt="Galeria 3" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
+          <div class="absolute inset-0 bg-[#C9A84C]/0 group-hover:bg-[#C9A84C]/15 transition-colors duration-300"></div>
+        </div>
+
+        <div class="aspect-square relative rounded-[8px] overflow-hidden group">
+          <img src="/images/onasuzdrawianieperkwoskapng.png" alt="Galeria 4" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
+          <div class="absolute inset-0 bg-[#C9A84C]/0 group-hover:bg-[#C9A84C]/15 transition-colors duration-300"></div>
+        </div>
+
+        <div class="aspect-square relative rounded-[8px] overflow-hidden group">
+          <img src="/images/onasuzdrawianieperkwoskapng.png" alt="Galeria 5" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
+          <div class="absolute inset-0 bg-[#C9A84C]/0 group-hover:bg-[#C9A84C]/15 transition-colors duration-300"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

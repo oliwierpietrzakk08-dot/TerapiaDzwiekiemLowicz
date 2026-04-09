@@ -1,0 +1,68 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHero from '../../components/PageHero.astro';
+---
+
+<Layout title="Warsztaty | Krystyna Perkowska" isHome={false}>
+  <PageHero title="WARSZTATY" />
+  
+  <section class="py-12 md:py-24 bg-white text-brand-dark reveal">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <span class="font-barlow font-bold text-brand-brown caps tracking-[0.2em] text-sm mb-4 block">
+          DLA GRUP
+        </span>
+        <h2 class="text-[3rem] font-normal font-cormorant leading-tight mb-8 text-brand-dark">
+          Warsztaty terapii dźwiękiem
+        </h2>
+        <p class="font-sans text-brand-dark/75 text-lg leading-[1.7] mb-12">
+          Warsztaty to rozszerzona forma pracy z dźwiękiem — łącząca teorię, praktykę i osobiste doświadczenie. Podczas 3 godzin uczestnicy poznają historię mis tybetańskich, uczą się podstaw gry na misach oraz przechodzą przez pełną sesję sound bath. Idealne jako event firmowy, integracja zespołu lub prezent dla bliskich.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 md:py-24 bg-brand-offwhite text-brand-dark reveal">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div class="max-w-3xl mx-auto">
+        <h3 class="font-cormorant text-4xl mb-12 text-center">Co zawiera warsztat</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="flex items-start gap-4">
+             <span class="text-[#d2d6ce] text-2xl font-bold">✓</span>
+             <p class="font-sans text-brand-dark/80">Wprowadzenie teoretyczne do terapii dźwiękiem</p>
+          </div>
+          <div class="flex items-start gap-4">
+             <span class="text-[#d2d6ce] text-2xl font-bold">✓</span>
+             <p class="font-sans text-brand-dark/80">Nauka gry na misach tybetańskich</p>
+          </div>
+          <div class="flex items-start gap-4">
+             <span class="text-[#d2d6ce] text-2xl font-bold">✓</span>
+             <p class="font-sans text-brand-dark/80">Pełna sesja Sound Bath</p>
+          </div>
+          <div class="flex items-start gap-4">
+             <span class="text-[#d2d6ce] text-2xl font-bold">✓</span>
+             <p class="font-sans text-brand-dark/80">Materiały edukacyjne + herbata</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 md:py-24 bg-white text-brand-dark reveal">
+    <div class="max-w-[1280px] mx-auto px-6">
+       <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+          <div>
+             <p class="font-sans text-lg mb-2"><strong>Czas trwania:</strong> 3 godziny</p>
+             <p class="font-sans text-lg mb-2"><strong>Cena:</strong> wycena indywidualna</p>
+             <p class="font-sans text-lg"><strong>Grupa:</strong> Min. 6 osób</p>
+          </div>
+          <div class="flex md:justify-end">
+             <a href="/kontakt" class="px-12 py-5 border-[1.5px] border-brand-dark text-brand-dark font-sans font-bold pill hover:bg-brand-dark hover:text-white transition-all duration-300 uppercase tracking-widest text-sm shadow-sm">
+               Zapytaj o wycenę
+             </a>
+          </div>
+       </div>
+    </div>
+  </section>
+
+</Layout>

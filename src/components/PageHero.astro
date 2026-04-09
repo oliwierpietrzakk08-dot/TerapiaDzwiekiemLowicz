@@ -1,0 +1,28 @@
+---
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<section class="relative h-[40vh] flex items-center justify-center bg-brand-dark overflow-hidden">
+  <!-- Subtle Background Pattern or SVG if needed, but requested #d2d6ce -->
+  <div class="absolute inset-0 bg-[#d2d6ce]"></div>
+  
+  <div class="relative z-10 text-center px-6">
+    <h1 class="text-white font-light font-cormorant text-[3.5rem] md:text-[5rem] caps tracking-wider animate-slide-up">
+      {title}
+    </h1>
+  </div>
+</section>
+
+<style>
+  @keyframes slide-up {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-slide-up {
+    animation: slide-up 0.8s ease-out forwards;
+  }
+</style>

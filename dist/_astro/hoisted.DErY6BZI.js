@@ -1,0 +1,1 @@
+import"./hoisted.BmnHOyU_.js";const t=document.getElementById("carousel"),n=document.getElementById("prev-btn"),o=document.getElementById("next-btn");if(t&&n&&o){const e=()=>t.querySelector(".carousel-item").offsetWidth+32;n.addEventListener("click",()=>{t.scrollBy({left:-e(),behavior:"smooth"})}),o.addEventListener("click",()=>{t.scrollBy({left:e(),behavior:"smooth"})})}

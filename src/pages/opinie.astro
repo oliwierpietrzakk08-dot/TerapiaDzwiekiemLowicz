@@ -1,0 +1,139 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+---
+
+<Layout title="Opinie | Krystyna Perkowska" isHome={false}>
+  <PageHero title="OPINIE" />
+  
+  <section class="py-12 md:py-24 bg-white text-brand-dark reveal">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div class="text-center mb-16">
+        <span class="font-barlow font-bold text-brand-brown caps tracking-[0.2em] text-sm mb-4 block">
+          CO MÓWIĄ KLIENCI
+        </span>
+        <h2 class="text-[3rem] font-normal font-cormorant leading-tight text-brand-dark">
+          Wasze doświadczenia
+        </h2>
+      </div>
+
+      <!-- Carousel Container -->
+      <div class="relative px-12">
+        <div id="carousel" class="flex gap-8 overflow-x-auto snap-x snap-mandatory scrollbar-hide pb-8">
+          <!-- Card 1 -->
+          <div class="carousel-item flex-none w-full md:w-[calc(33.333%-21.333px)] snap-start">
+            <div class="bg-white p-8 rounded-[12px] border border-black/5 shadow-sm hover:shadow-md transition-all duration-300 h-full flex flex-col">
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-[#D4E8D0] flex items-center justify-center font-sans font-bold text-brand-dark text-sm">AK</div>
+                  <span class="font-sans font-bold text-brand-dark text-sm">Anna Kowalska</span>
+                </div>
+                <span class="font-sans text-[#9E9E9E] text-[0.75rem]">Google</span>
+              </div>
+              <div class="flex gap-1 mb-4">
+                <span class="text-[#FBBC04]">★★★★★</span>
+              </div>
+              <p class="font-sans italic text-brand-dark/90 text-sm leading-relaxed flex-grow">
+                "Cudowne doświadczenie. Sesja z misami tybetańskimi pozwoliła mi całkowicie się wyłączyć i odprężyć. Gorąco polecam każdemu, kto szuka spokoju."
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="carousel-item flex-none w-full md:w-[calc(33.333%-21.333px)] snap-start">
+            <div class="bg-white p-8 rounded-[12px] border border-black/5 shadow-sm hover:shadow-md transition-all duration-300 h-full flex flex-col">
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-[#D0E2E8] flex items-center justify-center font-sans font-bold text-brand-dark text-sm">MN</div>
+                  <span class="font-sans font-bold text-brand-dark text-sm">Marek Nowak</span>
+                </div>
+                <span class="font-sans text-[#9E9E9E] text-[0.75rem]">Google</span>
+              </div>
+              <div class="flex gap-1 mb-4">
+                <span class="text-[#FBBC04]">★★★★★</span>
+              </div>
+              <p class="font-sans italic text-brand-dark/90 text-sm leading-relaxed flex-grow">
+                "Profesjonalne podejście i niesamowita atmosfera. Wibracje gongów czuć w całym ciele. To była moja pierwsza tego typu sesja, ale na pewno nie ostatnia."
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="carousel-item flex-none w-full md:w-[calc(33.333%-21.333px)] snap-start">
+            <div class="bg-white p-8 rounded-[12px] border border-black/5 shadow-sm hover:shadow-md transition-all duration-300 h-full flex flex-col">
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-[#E8D0D0] flex items-center justify-center font-sans font-bold text-brand-dark text-sm">KZ</div>
+                  <span class="font-sans font-bold text-brand-dark text-sm">Katarzyna Zielińska</span>
+                </div>
+                <span class="font-sans text-[#9E9E9E] text-[0.75rem]">Google</span>
+              </div>
+              <div class="flex gap-1 mb-4">
+                <span class="text-[#FBBC04]">★★★★★</span>
+              </div>
+              <p class="font-sans italic text-brand-dark/90 text-sm leading-relaxed flex-grow">
+                "Sound Bath grupowy to coś, co powinien przeżyć każdy. Przez 90 minut byłam w zupełnie innym świecie. Dziękuję!"
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="carousel-item flex-none w-full md:w-[calc(33.333%-21.333px)] snap-start">
+            <div class="bg-white p-8 rounded-[12px] border border-black/5 shadow-sm hover:shadow-md transition-all duration-300 h-full flex flex-col">
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-[#E8E4DC] flex items-center justify-center font-sans font-bold text-brand-dark text-sm">PJ</div>
+                  <span class="font-sans font-bold text-brand-dark text-sm">Piotr Jurkiewicz</span>
+                </div>
+                <span class="font-sans text-[#9E9E9E] text-[0.75rem]">Google</span>
+              </div>
+              <div class="flex gap-1 mb-4">
+                <span class="text-[#FBBC04]">★★★★★</span>
+              </div>
+              <p class="font-sans italic text-brand-dark/90 text-sm leading-relaxed flex-grow">
+                "Wyciszenie, którego nie da się opisać słowami. Krystyna to wspaniała osoba z niesamowitą energią. Miejsce godne polecenia każdemu."
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Arrows -->
+        <button id="prev-btn" class="absolute left-0 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full border border-brand-brown text-brand-brown flex items-center justify-center hover:bg-brand-brown hover:text-white transition-all duration-300">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <button id="next-btn" class="absolute right-0 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full border border-brand-brown text-brand-brown flex items-center justify-center hover:bg-brand-brown hover:text-white transition-all duration-300">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <div class="text-center mt-24">
+        <h3 class="font-cormorant text-2xl mb-8">Chcesz dodać swoją opinię? Znajdź nas na Google Maps</h3>
+        <a href="#" target="_blank" class="inline-block px-10 py-5 border-[1.5px] border-brand-dark text-brand-dark font-sans font-bold pill hover:bg-brand-dark hover:text-white transition-all duration-300 tracking-[0.1em] text-sm uppercase">
+          Dodaj opinię
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const carousel = document.getElementById('carousel');
+    const prevBtn = document.getElementById('prev-btn');
+    const nextBtn = document.getElementById('next-btn');
+
+    if (carousel && prevBtn && nextBtn) {
+      const getCardWidth = () => {
+        const firstCard = carousel.querySelector('.carousel-item');
+        return (firstCard as HTMLElement).offsetWidth + 32;
+      };
+
+      prevBtn.addEventListener('click', () => {
+        carousel.scrollBy({ left: -getCardWidth(), behavior: 'smooth' });
+      });
+
+      nextBtn.addEventListener('click', () => {
+        carousel.scrollBy({ left: getCardWidth(), behavior: 'smooth' });
+      });
+    }
+  </script>
+
+</Layout>
